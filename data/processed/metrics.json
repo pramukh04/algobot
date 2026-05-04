@@ -1,0 +1,38 @@
+{
+    "RL Agent (Ours)": {
+        "Final Value": 1066187.0,
+        "Total Return (%)": 6.6187,
+        "CAGR (%)": 1.9989270951139781,
+        "Sharpe Ratio": 0.23880393002963599,
+        "Max Drawdown (%)": -19.97421306642045,
+        "Win Rate (%)": 39.130434782608695,
+        "Total Trades": 184
+    },
+    "Buy & Hold (Index)": {
+        "Final Value": 1333223.375,
+        "Total Return (%)": 33.322337499999996,
+        "CAGR (%)": 9.288121312510933,
+        "Sharpe Ratio": 0.8135612513861326,
+        "Max Drawdown (%)": -14.276389960244467,
+        "Win Rate (%)": 0.0,
+        "Total Trades": 0
+    },
+    "MA Crossover": {
+        "Final Value": 1078884.5,
+        "Total Return (%)": 7.888450000000002,
+        "CAGR (%)": 2.3725312207354854,
+        "Sharpe Ratio": 0.25747103274709154,
+        "Max Drawdown (%)": -20.69947504471889,
+        "Win Rate (%)": 20.0,
+        "Total Trades": 5
+    },
+    "Random Monkey": {
+        "Final Value": 1226562.125,
+        "Total Return (%)": 22.656212500000006,
+        "CAGR (%)": 6.509763375555044,
+        "Sharpe Ratio": 0.7073503001495689,
+        "Max Drawdown (%)": -7.657294853213736,
+        "Win Rate (%)": 52.17391304347826,
+        "Total Trades": 345
+    }
+}
